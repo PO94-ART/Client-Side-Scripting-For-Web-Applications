@@ -1,0 +1,157 @@
+/* GENERAL PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef4fb;
+    color: #222222;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+h1,
+h2 {
+    color: #17365d;
+}
+
+
+/* QUESTION BOXES */
+
+.question-box {
+    border: 1px solid #b4c7e7;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 0 0 20px;
+    min-width: 0;
+}
+
+legend {
+    font-size: 18px;
+    font-weight: bold;
+    color: #17365d;
+    padding: 0 8px;
+}
+
+
+/* RADIO BUTTONS AND LABELS */
+
+label {
+    display: block;
+    padding: 8px;
+    cursor: pointer;
+}
+
+label:hover {
+    background-color: #eef4fb;
+}
+
+input[type="radio"] {
+    margin-right: 8px;
+}
+
+
+/* BUTTONS */
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #17365d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2f5597;
+}
+
+#clearButton {
+    background-color: #555555;
+}
+
+#clearButton:hover {
+    background-color: #333333;
+}
+
+
+/* QUESTION FEEDBACK */
+
+.feedback {
+    font-weight: bold;
+    margin-bottom: 0;
+    min-height: 24px;
+}
+
+.correct {
+    color: #2f6b3c;
+}
+
+.incorrect {
+    color: #b00020;
+}
+
+
+/* FINAL RESULTS */
+
+.results-box {
+    background-color: #eef4fb;
+    border: 1px solid #b4c7e7;
+    border-radius: 5px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+.results-box h2 {
+    margin-top: 0;
+}
+
+#finalScore,
+#finalResult {
+    font-weight: bold;
+}
+
+
+/* SMALLER SCREENS */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .question-box {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
