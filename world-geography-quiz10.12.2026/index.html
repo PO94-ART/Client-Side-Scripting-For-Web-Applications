@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>World Geography Quiz</title>
+
+    <link rel="stylesheet" href="../world-geography-quiz10.12.2026/css/style.css">
+
+    <script src="../world-geography-quiz10.12.2026/js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>World Geography Quiz</h1>
+
+        <p>Test your knowledge of world geography.</p>
+
+        <p>Select one answer for each question and click
+            Submit Answers. You must answer at least
+            three questions correctly to pass.</p>
+ 
+
+        <form id="quizForm">
+					<!-- Question 1 -->
+					 <fieldset class="question-box">
+
+						<legend id="question0"></legend>
+
+						<label>
+							<input type="radio"
+											name="question0"
+											value="rome">
+								Rome
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question0"
+											value="paris">
+								Paris
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question0"
+											value="madrid">
+								Madrid
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question0"
+											value="berlin">
+								Berlin
+						</label>
+
+						<p id="result0"
+								class="feedback"
+								aria-live="polite"></p>
+
+					</fieldset>
+
+					<!--Question 2  -->
+
+					<fieldset class="question-box">
+
+						<legend id="question1"></legend>
+
+						<label>
+							<input type="radio"
+											name="question1"
+											value="atlantic">
+								Atlantic Ocean
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question1"
+											value="indian">
+								Indian Ocean
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question1"
+											value="pacific">
+								Pacific Ocean
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question1"
+											value="arctic">
+								Arctic Ocean
+						</label>
+
+						<p id="result1"
+								class="feedback"
+								aria-live="polite"></p>
+
+					</fieldset>
+
+					<!-- QUESTION 3 -->
+
+					<fieldset class="question-box">
+
+						<legend id="question2"></legend>
+
+						<label>
+							<input type="radio"
+											name="question2"
+											value="europe">
+							Europe
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question2"
+											value="asia">
+							Asia
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question2"
+											value="africa">
+							Africa
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question2"
+											value="southamerica">
+							South America
+						</label>
+
+						<p id="result2"
+								class="feedback"
+								aria-live="polite"></p>
+
+					</fieldset>
+
+					<!-- QUESTION 4 -->
+
+					<fieldset class="question-box">
+
+						<legend id="question3"></legend>
+
+						<label>
+							<input type="radio"
+											name="question3"
+											value="sydney">
+							Sydney
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question3"
+											value="melbourne">
+							Melbourne
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question3"
+											value="perth">
+							Perth
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question3"
+											value="canberra">
+							Canberra
+						</label>
+
+						<p id="result3"
+								class="feedback"
+								aria-live="polite"></p>
+
+					</fieldset>
+
+					<!-- QUESTION 5 -->
+
+					<fieldset class="question-box">
+
+						<legend id="question4"></legend>
+
+						<label>
+							<input type="radio"
+											name="question4"
+											value="canada">
+							Canada
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question4"
+											value="china">
+							China
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question4"
+											value="russia">
+							Russia
+						</label>
+
+						<label>
+							<input type="radio"
+											name="question4"
+											value="usa">
+							United States
+						</label>
+
+						<p id="result4"
+								class="feedback"
+								aria-live="polite"></p>
+
+					</fieldset>
+
+					<!-- QUIZ BUTTONS -->
+
+					<div class="button-group">
+
+						<button type="submit">
+							Submit Answers
+						</button>
+
+						<button type="button" id="clearButton">
+							Clear Quiz
+						</button>
+
+					</div>
+
+        </form>
+
+			<!-- FINAL RESULTS -->
+
+        <section class="results-box" aria-live="polite">
+
+            <h2>Your Results</h2>
+
+            <p id="finalScore"></p>
+
+            <p id="finalResult"></p>
+
+        </section>
+
+
+        
+
+    </main>
+
+</body>
+
+</html>
